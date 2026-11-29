@@ -5,11 +5,10 @@
 
 <h3 align="left">Work</h3>
 
-<p>
-  I’m currently working at  
-  <a href="https://calagopus.com" target="_blank"><strong>Calagopus</strong></a>  
-  as part of the staff team (not a maintainer).
-</p>
+I'm currently working:
+
+- at [**Calagopus**](https://calagopus.com) as part of the staff team (not a maintainer)
+- on [**Anthony01M Hosting**](https://hosting.anthony.sir.systems) as the founder
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
