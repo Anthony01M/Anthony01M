@@ -29,8 +29,8 @@ I'm currently working:
 <!--START_SECTION:waka-->
 
 ```txt
-Other        29 hrs 17 mins        ███████████████████████▓░   94.48 %
-JavaScript   1 hr 42 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.52 %
+Other        28 hrs 48 mins        ████████████████████████░   95.61 %
+JavaScript   1 hr 19 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 %
 ```
 
 <!--END_SECTION:waka-->
